@@ -1,3 +1,6 @@
 pyTelegramBotAPI
 requests
 psutil
+pyotp
+phonenumbers
+beautifulsoup4
