@@ -12,7 +12,7 @@ from datetime import datetime
 from telebot.types import InlineKeyboardMarkup, InlineKeyboardButton
 
 # ─── CONFIG ───────────────────────────────────────────────────────
-BOT_TOKEN = "8875059934:AAHRiqsKX8lYn8ByIgF4JooTvmqlyYUd71Y"
+BOT_TOKEN = "8875059934:AAGHwnQiw3Su4FE0sejh3g-3xc5qyTcIIBk"
 OPENAI_API_KEY = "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"
 ADMIN_IDS = [8348555334]
 
